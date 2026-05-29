@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Centre Médico-Laser Al Kawtar | Fès</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        cream:'#F7F3EE',
+        pearl:'#FFFFFF',
+        nude:'#EADDD1',
+        gold:'#BFA46A',
+        bronze:'#8B6F43',
+        green:'#3D6B63',
+        dark:'#182423',
+        soft:'#EEF5F3'
+      },
+      fontFamily: {
+        sans:['Inter','sans-serif'],
+        serif:['Playfair Display','serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+body { background:#F7F3EE; color:#182423; }
+.hero {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(191,164,106,.18), transparent 30%),
+    radial-gradient(circle at 90% 30%, rgba(61,107,99,.16), transparent 35%),
+    linear-gradient(110deg,#F7F3EE 0%,#FFFFFF 55%,#EEF5F3 100%);
+}
+.nav { background:rgba(255,255,255,.94); backdrop-filter:blur(18px); border-bottom:1px solid rgba(191,164,106,.18); }
+.shadow-soft { box-shadow:0 28px 90px rgba(24,36,35,.12); }
+.card-hover { transition:.28s ease; }
+.card-hover:hover { transform:translateY(-7px); box-shadow:0 24px 70px rgba(24,36,35,.14); }
+.field { width:100%; border-radius:18px; background:#F7F3EE; border:1px solid rgba(191,164,106,.25); padding:15px 17px; outline:none; }
+.field:focus { border-color:#BFA46A; box-shadow:0 0 0 4px rgba(191,164,106,.12); }
+</style>
+</head>
+
+<body class="font-sans">
+
+<nav class="fixed top-0 left-0 right-0 z-50 nav">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 h-20 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-4">
+      <div class="w-14 h-14 rounded-full bg-green text-gold flex items-center justify-center font-serif text-3xl font-bold border border-gold/30">K</div>
+      <div>
+        <div class="font-serif font-bold text-2xl leading-none">Al Kawtar</div>
+        <div class="text-[10px] font-extrabold tracking-[.25em] uppercase text-gold mt-1">Médico-Laser · Fès</div>
+      </div>
+    </a>
+
+    <div class="hidden lg:flex items-center gap-8 text-sm font-bold text-dark/70">
+      <a href="#services" class="hover:text-gold">Services</a>
+      <a href="#apropos" class="hover:text-gold">À propos</a>
+      <a href="#laser" class="hover:text-gold">Laser</a>
+      <a href="#rdv" class="hover:text-gold">RDV</a>
+    </div>
+
+    <a href="#rdv" class="bg-green text-white px-7 py-3 rounded-full font-extrabold shadow-lg">Réserver</a>
+  </div>
+</nav>
+
+<header class="hero min-h-screen pt-28 flex items-center overflow-hidden">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-12 items-center py-16">
+    <div class="text-center lg:text-left">
+      <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/90 border border-gold/25 mb-7">
+        <span class="text-gold">✦</span>
+        <span class="text-[11px] tracking-[.25em] uppercase font-extrabold text-bronze">Clinique Al Kawtar · Fès</span>
+      </div>
+
+      <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl leading-[.95] font-bold mb-7">
+        Votre peau,<br>
+        entre expertise<br>
+        <span class="text-gold">et technologie.</span>
+      </h1>
+
+      <p class="text-dark/70 text-lg leading-9 max-w-xl mx-auto lg:mx-0 mb-8">
+        Le Centre Médico-Laser Al Kawtar à Fès propose des soins médico-esthétiques avancés : épilation laser définitive, médecine esthétique, traitements dermatologiques et rajeunissement cutané.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-10">
+        <a href="#rdv" class="bg-green text-white px-8 py-4 rounded-full font-extrabold shadow-xl">📅 Prendre rendez-vous</a>
+        <a href="https://maps.app.goo.gl/rGHFaRgt8zChVAUt6" target="_blank" class="bg-white border border-gold/35 text-dark px-8 py-4 rounded-full font-extrabold">📍 Localisation</a>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="bg-white/90 rounded-3xl p-5 border border-gold/15 shadow-soft"><b class="text-gold">Laser</b><p class="text-xs text-dark/55 mt-1">Alexandrite</p></div>
+        <div class="bg-white/90 rounded-3xl p-5 border border-gold/15 shadow-soft"><b class="text-gold">Botox</b><p class="text-xs text-dark/55 mt-1">rides & nez</p></div>
+        <div class="bg-white/90 rounded-3xl p-5 border border-gold/15 shadow-soft"><b class="text-gold">Fillers</b><p class="text-xs text-dark/55 mt-1">cernes & AH</p></div>
+        <div class="bg-white/90 rounded-3xl p-5 border border-gold/15 shadow-soft"><b class="text-gold">Peau</b><p class="text-xs text-dark/55 mt-1">taches & acné</p></div>
+      </div>
+    </div>
+
+    <div class="relative">
+      <div class="bg-white rounded-[3rem] p-5 shadow-soft">
+        <div class="w-full h-[700px] rounded-[2.3rem] bg-gradient-to-br from-soft via-white to-cream flex items-center justify-center relative overflow-hidden">
+  <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-green/15 blur-3xl"></div>
+  <div class="absolute -bottom-28 -left-20 w-96 h-96 rounded-full bg-gold/20 blur-3xl"></div>
+  <div class="absolute inset-8 rounded-[2rem] border border-gold/20"></div>
+
+  <div class="relative z-10 text-center px-8">
+    <div class="w-28 h-28 mx-auto rounded-full bg-green text-gold flex items-center justify-center font-serif text-5xl font-bold shadow-soft mb-8">K</div>
+    <p class="uppercase tracking-[.35em] text-xs font-extrabold text-bronze mb-4">Centre médico-laser</p>
+    <h2 class="font-serif text-5xl md:text-6xl font-bold text-dark mb-5">Al Kawtar</h2>
+    <p class="text-dark/65 max-w-md mx-auto leading-8">
+      Laser · médecine esthétique · dermatologie · soins anti-âge
+    </p>
+    <div class="flex flex-wrap justify-center gap-3 mt-8">
+      <span class="bg-white/90 px-4 py-2 rounded-full text-sm font-bold text-green border border-gold/20">⚡ Laser</span>
+      <span class="bg-white/90 px-4 py-2 rounded-full text-sm font-bold text-green border border-gold/20">💉 Botox</span>
+      <span class="bg-white/90 px-4 py-2 rounded-full text-sm font-bold text-green border border-gold/20">🌿 Peau</span>
+    </div>
+  </div>
+</div>
+      </div>
+
+      <div class="absolute -bottom-8 left-6 right-6 bg-white/95 backdrop-blur-xl rounded-[2rem] p-6 shadow-soft flex items-center justify-between gap-4">
+        <div>
+          <h2 class="font-serif text-3xl font-bold">Centre Al Kawtar</h2>
+          <p class="text-sm text-dark/60 mt-1">Laser · Médecine esthétique · Dermatologie</p>
+        </div>
+        <div class="w-20 h-20 rounded-full bg-green text-gold flex items-center justify-center font-serif text-4xl font-bold">K</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="services" class="py-24 px-5 md:px-8 bg-white">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <p class="text-gold font-extrabold text-xs uppercase tracking-[.25em] mb-4">Services</p>
+      <h2 class="font-serif text-4xl md:text-6xl font-bold mb-5">Soins médico-esthétiques avancés</h2>
+      <p class="text-dark/60 leading-8">Une prise en charge complète pour la peau, le laser, l’anti-âge et les traitements ciblés.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <article class="bg-cream rounded-[2rem] p-8 border border-gold/15 card-hover">
+        <div class="text-5xl mb-5">⚡</div>
+        <h3 class="font-serif text-2xl font-bold mb-3">Épilation laser</h3>
+        <p class="text-dark/60 leading-7 text-sm">Épilation définitive avec technologies laser, notamment Alexandrite Cynosure Elite Plus.</p>
+      </article>
+
+      <article class="bg-cream rounded-[2rem] p-8 border border-gold/15 card-hover">
+        <div class="text-5xl mb-5">💉</div>
+        <h3 class="font-serif text-2xl font-bold mb-3">Médecine esthétique</h3>
+        <p class="text-dark/60 leading-7 text-sm">Botox, fillers, acide hyaluronique, traitement des cernes et rides.</p>
+      </article>
+
+      <article class="bg-cream rounded-[2rem] p-8 border border-gold/15 card-hover">
+        <div class="text-5xl mb-5">🌿</div>
+        <h3 class="font-serif text-2xl font-bold mb-3">Soins de la peau</h3>
+        <p class="text-dark/60 leading-7 text-sm">Cicatrices d’acné, taches pigmentaires, verrues et lésions vasculaires.</p>
+      </article>
+
+      <article class="bg-cream rounded-[2rem] p-8 border border-gold/15 card-hover">
+        <div class="text-5xl mb-5">✨</div>
+        <h3 class="font-serif text-2xl font-bold mb-3">Anti-âge</h3>
+        <p class="text-dark/60 leading-7 text-sm">Traitements anti-âge, soins capillaires et amélioration de la qualité de peau.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="apropos" class="py-24 px-5 md:px-8 bg-cream">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-14 items-center">
+    <div class="relative">
+      <div class="absolute -inset-5 bg-soft rounded-[3rem] rotate-3"></div>
+      <div class="relative rounded-[3rem] shadow-soft w-full h-[620px] bg-gradient-to-br from-white via-soft to-cream overflow-hidden flex items-center justify-center">
+  <div class="absolute top-10 left-10 w-40 h-40 rounded-full bg-gold/20 blur-2xl"></div>
+  <div class="absolute bottom-10 right-10 w-56 h-56 rounded-full bg-green/15 blur-2xl"></div>
+  <div class="relative z-10 text-center px-8">
+    <div class="text-7xl mb-6">✨</div>
+    <h3 class="font-serif text-4xl font-bold text-dark mb-4">Technologie & soin</h3>
+    <p class="text-dark/60 max-w-md leading-8">Un espace médical dédié au laser, à la dermatologie esthétique et aux traitements ciblés.</p>
+  </div>
+</div>
+    </div>
+
+    <div>
+      <p class="text-gold font-extrabold text-xs uppercase tracking-[.25em] mb-4">À propos</p>
+      <h2 class="font-serif text-4xl md:text-6xl font-bold mb-7">Une expertise médicale au service de l’esthétique.</h2>
+      <p class="text-dark/70 leading-9 mb-6">
+        Situé à Fès au sein de la Clinique Al Kawtar, le centre propose une approche médico-esthétique encadrée, avec des traitements personnalisés selon le type de peau, les besoins et les objectifs de chaque patient.
+      </p>
+      <p class="text-dark/70 leading-9 mb-8">
+        L’équipe, incluant la Dr Dina, accompagne les patients dans des protocoles laser, anti-âge, dermatologiques et esthétiques avancés.
+      </p>
+
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="p-5 rounded-2xl bg-white border border-gold/15 font-bold">✓ Épilation définitive</div>
+        <div class="p-5 rounded-2xl bg-white border border-gold/15 font-bold">✓ Laser CO2 / IPL</div>
+        <div class="p-5 rounded-2xl bg-white border border-gold/15 font-bold">✓ Botox & fillers</div>
+        <div class="p-5 rounded-2xl bg-white border border-gold/15 font-bold">✓ Soins capillaires</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="laser" class="py-24 px-5 md:px-8 bg-white">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-3 gap-8">
+    <div class="lg:col-span-1">
+      <p class="text-gold font-extrabold text-xs uppercase tracking-[.25em] mb-4">Technologie</p>
+      <h2 class="font-serif text-4xl md:text-5xl font-bold mb-6">Laser & dermatologie ciblée.</h2>
+      <p class="text-dark/65 leading-8">Des technologies adaptées pour traiter les poils, les taches, les cicatrices, les verrues et les lésions vasculaires.</p>
+    </div>
+
+    <div class="lg:col-span-2 grid sm:grid-cols-2 gap-5">
+      <div class="bg-cream rounded-[2rem] p-7 border border-gold/15"><b class="text-gold">01</b><h3 class="font-serif text-2xl font-bold mt-3">Laser Alexandrite</h3><p class="text-dark/60 mt-3 leading-7">Épilation définitive précise et progressive.</p></div>
+      <div class="bg-cream rounded-[2rem] p-7 border border-gold/15"><b class="text-gold">02</b><h3 class="font-serif text-2xl font-bold mt-3">Laser CO2</h3><p class="text-dark/60 mt-3 leading-7">Traitement des cicatrices, textures et imperfections cutanées.</p></div>
+      <div class="bg-cream rounded-[2rem] p-7 border border-gold/15"><b class="text-gold">03</b><h3 class="font-serif text-2xl font-bold mt-3">IPL</h3><p class="text-dark/60 mt-3 leading-7">Prise en charge des taches et rougeurs selon indication.</p></div>
+      <div class="bg-cream rounded-[2rem] p-7 border border-gold/15"><b class="text-gold">04</b><h3 class="font-serif text-2xl font-bold mt-3">Anti-âge</h3><p class="text-dark/60 mt-3 leading-7">Protocoles personnalisés pour l’éclat, la fermeté et la qualité de peau.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="rdv" class="py-24 px-5 md:px-8 bg-dark">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-2 rounded-[3rem] overflow-hidden shadow-soft">
+    <div class="p-10 md:p-16 bg-gradient-to-br from-dark to-green text-white">
+      <p class="text-gold font-extrabold text-xs uppercase tracking-[.25em] mb-4">Adresse & contact</p>
+      <h2 class="font-serif text-4xl md:text-6xl font-bold mb-8">Demander un rendez-vous.</h2>
+
+      <div class="space-y-6 text-white/85 leading-8">
+        <p>📍 Centre Médico-Laser Al Kawtar, Clinique Al Kawtar, Fès.</p>
+        <p>📱 Contact WhatsApp : formulaire direct.</p>
+        <p>✨ Laser · médecine esthétique · soins dermatologiques.</p>
+      </div>
+
+      <div class="mt-10 flex flex-col sm:flex-row gap-4">
+        <a href="https://maps.app.goo.gl/rGHFaRgt8zChVAUt6" target="_blank" class="bg-white text-dark px-7 py-4 rounded-2xl font-extrabold text-center">📍 Ouvrir Maps</a>
+      </div>
+    </div>
+
+    <div class="p-10 md:p-16 bg-white">
+      <h3 class="font-serif text-4xl font-bold mb-3">Formulaire RDV</h3>
+      <p class="text-dark/60 mb-9">Le message sera préparé automatiquement sur WhatsApp.</p>
+
+      <form onsubmit="sendWhatsApp(event)" class="space-y-5">
+        <div class="grid sm:grid-cols-2 gap-5">
+          <input id="name" required class="field" placeholder="Votre nom">
+          <input id="phone" required class="field" placeholder="Votre numéro">
+        </div>
+
+        <select id="service" class="field">
+          <option>Épilation définitive au laser</option>
+          <option>Botox</option>
+          <option>Fillers / acide hyaluronique</option>
+          <option>Traitement des cernes</option>
+          <option>Cicatrices d’acné</option>
+          <option>Taches pigmentaires</option>
+          <option>Verrues / lésions vasculaires</option>
+          <option>Laser CO2 / IPL</option>
+          <option>Soins capillaires</option>
+          <option>Traitement anti-âge</option>
+        </select>
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <input id="date" type="date" class="field">
+          <select id="time" class="field">
+            <option>Matin</option>
+            <option>Après-midi</option>
+            <option>Fin de journée</option>
+            <option>À confirmer</option>
+          </select>
+        </div>
+
+        <textarea id="message" class="field min-h-[120px]" placeholder="Votre demande..."></textarea>
+
+        <button class="w-full bg-green text-white py-5 rounded-2xl font-extrabold shadow-xl hover:bg-dark transition">
+          Envoyer via WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<a href="https://wa.me/212659228606?text=Bonjour%2C%20je%20souhaite%20prendre%20rendez-vous%20au%20Centre%20M%C3%A9dico-Laser%20Al%20Kawtar" target="_blank" class="fixed right-5 bottom-5 w-16 h-16 bg-green-500 text-white rounded-full flex items-center justify-center text-3xl shadow-2xl z-50">☘</a>
+
+<footer class="bg-white py-10 px-6 text-center border-t border-soft">
+  <p class="font-serif text-2xl font-bold">Centre Médico-Laser Al Kawtar</p>
+  <p class="text-dark/55 mt-2 text-sm">Clinique Al Kawtar · Fès · Laser & médecine esthétique</p>
+</footer>
+
+<script>
+function sendWhatsApp(event) {
+  event.preventDefault();
+  const name = document.getElementById('name').value.trim();
+  const tel = document.getElementById('phone').value.trim();
+  const service = document.getElementById('service').value;
+  const date = document.getElementById('date').value || 'À confirmer';
+  const time = document.getElementById('time').value;
+  const msg = document.getElementById('message').value.trim();
+  const text = `Bonjour Centre Médico-Laser Al Kawtar ✨%0A%0AJe souhaite prendre rendez-vous.%0A%0A👤 Nom: ${name}%0A📞 Téléphone: ${tel}%0A💎 Service: ${service}%0A📅 Date souhaitée: ${date}%0A🕒 Créneau: ${time}%0A📝 Message: ${msg || 'Aucun'}%0A%0AMerci.`;
+  window.open(`https://wa.me/212659228606?text=${text}`, '_blank');
+}
+</script>
+
+</body>
+</html>
